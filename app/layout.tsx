@@ -2,11 +2,13 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Tessa & Kevin — Wedding Invitation",
-  description: "Join us as we celebrate our love. September 14, 2025 · Bali, Indonesia",
+  title: "Denada & Andrian — Wedding Invitation",
+  description:
+    "Join us as we celebrate our love. September 14, 2025 · Bali, Indonesia",
   openGraph: {
-    title: "Tessa & Kevin — Wedding Invitation",
-    description: "Join us as we celebrate our love. September 14, 2025 · Bali, Indonesia",
+    title: "Denada & Andrian — Wedding Invitation",
+    description:
+      "Join us as we celebrate our love. September 14, 2025 · Bali, Indonesia",
   },
 };
 
@@ -20,7 +22,11 @@ export default function RootLayout({
       <head>
         {/* Google Fonts preconnect */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
       </head>
       <body>{children}</body>
     </html>

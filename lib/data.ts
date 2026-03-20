@@ -71,7 +71,7 @@ export const storyStages: StoryStage[] = [
     label: "stage 01",
     title: "How We Met",
     description:
-      "It was a rainy afternoon in Jakarta when Kevin bumped into Tessa at a small bookstore. They spent three hours talking about everything — and forgot it was still raining.",
+      "It was a rainy afternoon in Jakarta when Andrian bumped into Denada at a small bookstore. They spent three hours talking about everything — and forgot it was still raining.",
     photos: [
       {
         id: 101,
@@ -131,7 +131,7 @@ export const storyStages: StoryStage[] = [
     label: "stage 03",
     title: "The Proposal",
     description:
-      "Under a thousand paper stars that Kevin spent weeks folding, he asked the question Tessa had been quietly hoping for. She said yes before he finished the sentence.",
+      "Under a thousand paper stars that Andrian spent weeks folding, he asked the question Denada had been quietly hoping for. She said yes before he finished the sentence.",
     photos: [
       {
         id: 301,

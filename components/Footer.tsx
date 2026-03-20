@@ -6,7 +6,7 @@ export default function Footer() {
           className="text-[#C9A96E] text-3xl"
           style={{ fontFamily: "var(--font-great-vibes)" }}
         >
-          Tessa &amp; Kevin
+          Denada &amp; Andrian
         </p>
         <p
           className="text-[#8A8178] text-xs tracking-[0.18em] uppercase"
